@@ -12,14 +12,16 @@ jobs:
   build:
     runs-on: ubuntu-latest
 
+# ... 省略 ...
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5   # <-- 将 v4 更新为 v5
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6  # <-- 将 v5 更新为 v6
         with:
           python-version: "3.12"
+# ... 省略 ...
 
       - name: Install dependencies
         run: pip install -r requirements.txt
